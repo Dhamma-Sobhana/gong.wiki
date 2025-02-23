@@ -22,6 +22,10 @@ The smaller amplifiers are used in locations where only 2 of the smaller types o
 - Dimensions: 280 x 75 x 190 mm
 - Weight: 4.5 kg
 
+![](https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_27/277393/12731737_800.jpg)
+
+![](https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_27/277393/12731712_800.jpg)
+
 ### Swissonic SA 125
 
 The bigger amplifiers are used in locations where 4 or more small speakers are installed, or 2 bigger ones.
@@ -36,6 +40,10 @@ The bigger amplifiers are used in locations where 4 or more small speakers are i
 - Sum EQ
 - Dimensions: 420 x 88 x 262 mm
 - Weight: 8.90 kg
+
+![](https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_27/277370/12732102_800.jpg)
+
+![](https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_27/277370/12732087_800.jpg)
 
 ## Speakers
 
@@ -62,6 +70,10 @@ The smaller speakers are used inside the buildings. Two are used on each floor a
 - Dimensions (H x W x D): 258 x 168 x 163 mm
 - Weight: 2.75 kg
 
+![](https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_50/508921/16134321_800.jpg)
+
+![](https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_50/508921/16134336_800.jpg)
+
 ### Sirus Reflect 8 White
 
 The bigger speakers are used in outdoor locations mounted on the facade of buildings.
@@ -79,6 +91,10 @@ The bigger speakers are used in outdoor locations mounted on the facade of build
 - Dimensions (H x W x D): 381 x 250 x 250 mm
 - Weight: 5 kg
 
+![](https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_50/508925/16135041_800.jpg)
+
+![](https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_50/508925/16135066_800.jpg)
+
 ## Speaker cable
 
 Speakers are connected in parallel using sturdy speaker cable. The color of the cable is different from electric cables and should lessen the risk of mixup.
@@ -93,6 +109,8 @@ Use blue line as _COM_ and red line as _100V_.
 - 100 metre roll
 - Colour: Grey / Light purple
 
+![](https://thumbs.static-thomann.de/thumb/padthumb600x600/pics/bdb/_29/291889/6101340_800.jpg)
+
 ## Computers
 
 The system runs on multiple single board computers.
@@ -101,11 +119,15 @@ The system runs on multiple single board computers.
 
 Connects to network using ethernet cables.
 
+![](https://www.raspberrypi.com/documentation/computers/images/3-model-b-plus.jpg)
+
 ## Accessories
 
-### IQaudio
+### IQaudio DAC+
 
-Sound card for Raspberry Pi to increase audio output.
+Sound card for Raspberry Pi to increase audio output level.
+
+![](https://www.electrokit.com/cache/9d/700x700-product_41018_41018063_dac-plus-1.jpg)
 
 ### Button
 
