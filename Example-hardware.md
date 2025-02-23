@@ -1,5 +1,3 @@
-# Example hardware
-
 This is document shows hardware that is currently or will be used for running the gong system.
 
 ## Amplifiers
