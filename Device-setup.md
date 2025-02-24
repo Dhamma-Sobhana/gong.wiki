@@ -38,12 +38,31 @@ Check out the [server readme](https://github.com/Dhamma-Sobhana/gong/blob/main/s
 
 # Player
 
-# NAME
+## DAC
+Players use DAC sound cards for better audio output. Connect this while the device is turned off.
+
+Enable the use of the DAC:
+
+1. Go to _Device configuration_
+2. Scroll down to _Custom configuration_
+3. Click _Add custom configuration_
+4. Name: _BALENA_HOST_CONFIG_dtoverlay_
+5. Value: _iqaudio-dacplus_
+
+<img width="632" alt="image" src="https://github.com/user-attachments/assets/8c95a0ec-7879-4ddd-8530-41e68b569bce" />
+
+## Device Variables
+
+Override the fleet variables for the following fields.
+
+<img width="845" alt="image" src="https://github.com/user-attachments/assets/c4a7e21b-350b-4101-b1c2-a4cffb6c8091" />
+
+### NAME
 The device name. This name needs to be added to the server configuration _DEVICES_ as well to check device status if does not exist yet.
 
 Example: _female-house-player_
 
-# LOCATIONS
+### LOCATIONS
 Comma separate locations this player handles.
 
 Example: _student-accommodation_
@@ -54,7 +73,7 @@ Check out the [player readme](https://github.com/Dhamma-Sobhana/gong/blob/main/p
 
 # Remote
 
-# NAME
+## NAME
 The device name. This name needs to be added to the server configuration _DEVICES_ as well to check device status if does not exist yet.
 
 Example: _main-house-remote_
