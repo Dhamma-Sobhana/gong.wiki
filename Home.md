@@ -4,3 +4,4 @@ Most Development documentation is stored in [README.md](https://github.com/Dhamm
 
 * [[Example Hardware|Example-hardware]]
 * [[User documentation|UserDocumentation]]
+* [[Device setup|Device-setup]]
