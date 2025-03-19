@@ -32,7 +32,11 @@ Devices are set up and managed with balena Cloud.
 # Server
 There should exist only one active server.
 
-Server is using a real time clock to keep time over reboots.
+Server is using a real time clock to keep time over reboots. On the fleet the following configuration is set:
+
+Name: `BALENA_HOST_CONFIG_dtoverlay`
+
+Value: `i2c-rtc,ds3231`
 
 No extra configuration is needed as fleet defaults are used.
 
