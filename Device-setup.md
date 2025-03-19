@@ -32,6 +32,8 @@ Devices are set up and managed with balena Cloud.
 # Server
 There should exist only one active server.
 
+Server is using a real time clock to keep time over reboots.
+
 No extra configuration is needed as fleet defaults are used.
 
 Check out the [server readme](https://github.com/Dhamma-Sobhana/gong/blob/main/server/README.md) for details about the default configuration.
